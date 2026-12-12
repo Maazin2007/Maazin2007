@@ -57,6 +57,11 @@
 
 <br>
 
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Maazin2007" alt="maazin2007" />
+</p>
+
 <p align="center">
   <a href="https://token-heat-map.vercel.app/Maazin2007">
     <picture>
@@ -65,8 +70,4 @@
       <img alt="AI Coding Token Heatmap" src="https://token-heat-map.vercel.app/api/svg/Maazin2007?theme=github-dark" width="100%" />
     </picture>
   </a>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Maazin2007" alt="maazin2007" />
 </p>
