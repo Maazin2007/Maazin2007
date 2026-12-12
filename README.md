@@ -57,6 +57,14 @@
 
 <br>
 
+<a href="https://token-heatmap.vercel.app/maazin-osama-khattak">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://token-heatmap.vercel.app/api/svg/maazin-osama-khattak?theme=github-dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://token-heatmap.vercel.app/api/svg/maazin-osama-khattak?theme=light" />
+    <img alt="AI Coding Token Heatmap" src="https://token-heatmap.vercel.app/api/svg/maazin-osama-khattak?theme=github-dark" width="100%" />
+  </picture>
+</a>
+
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Maazin2007" alt="maazin2007" />
 </p>
